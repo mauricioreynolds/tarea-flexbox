@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    padding: 15px;
+    background-color: #fff;
+}
+
+.superior {
+    display: flex;             
+    align-items: center;       
+    border: 1px solid #000;
+    padding: 10px;
+    position: relative;       
+    justify-content: center;   
+}
+
+.logo {
+    border: 1px solid #000;
+    padding: 5px 30px;
+    font-weight: bold;
+    position: absolute;        
+    left: 10px;                
+}
+
+.menu {
+    display: flex; 
+    gap: 30px;
+}
+
+.espacio-vacio {
+    height: 300px;
+    border: 1px solid #000;
+    margin: 15px 0;
+}
+
+
+.anuncio {
+    display: flex;
+    flex-direction: column;    
+    align-items: center;       
+    padding: 20px;
+    border: 1px solid #000;
+}
+
+.caja-headline4 {
+    width: 90%;
+    border: 1px solid #000;
+    text-align: center;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.contenedor-cartas {
+    display: flex;            
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.carta {
+    flex: 1;                  
+    border: 1px solid #000;
+    padding: 30px;
+    text-align: center;
+}
+
+
+.seccion-gris {
+    background-color: #e0e0e0;
+    display: flex;
+    flex-direction: column;    
+    align-items: center;       
+    padding: 30px;
+    border: 1px solid #000;
+    gap: 15px;
+}
+
+.barra-blanca {
+    width: 70%;
+    height: 30px;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.boton {
+    padding: 5px 20px;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+}
+
+.logo-chico {
+    border: 1px solid #000;
+    padding: 5px 15px;
+    background: #fff;
+}
+
+.pie {
+    display: flex;             
+    justify-content: space-between;
+    padding: 20px 0;
+    border-top: 1px solid #000;
+}
+
+.col {
+    flex: 1;               
+}
+
+.col h4 {
+    margin-bottom: 10px;
+}
